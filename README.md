@@ -1,6 +1,6 @@
 # 双键神器（DuoKey）· 双键翻页
 
-[简体中文](README.md) · [English](README.en.md)
+[简体中文](README.md) · [English](README.en.md) · [设备兼容记录](docs/compatibility.md)
 
 [![最新版本](https://img.shields.io/github/v/release/Ni-teacher/shuangjianshenqi?label=release&color=4865FC&labelColor=111C34)](https://github.com/Ni-teacher/shuangjianshenqi/releases/latest)
 [![下载量](https://img.shields.io/github/downloads/Ni-teacher/shuangjianshenqi/total?label=downloads&color=4865FC&labelColor=111C34)](https://github.com/Ni-teacher/shuangjianshenqi/releases)
@@ -17,6 +17,23 @@
 > [更新说明](https://github.com/Ni-teacher/shuangjianshenqi/releases/tag/v3.2) · [SHA256SUMS.txt 校验值](https://github.com/Ni-teacher/shuangjianshenqi/releases/latest/download/SHA256SUMS.txt) · [使用手册](docs/guide.md)
 
 > 小提示：v3.2 安装包在桌面显示的应用名是「双键翻页」，包名为 `local.pager.duo`；「双键神器（DuoKey）」是项目名。日常使用中文界面。
+
+## 实机界面
+
+<table>
+<tr>
+<td width="42%" align="center" valign="top">
+<img src="assets/screenshots/01-key-settings.jpg" width="300" alt="双键翻页 v3.2 按键配置实机截图：左键识别为 iKeyMouse_KM Consumer Control · F7 / 65，单击绑定点击左侧，双击、三击、长按可分别设置"><br>
+<sub><b>按键配置</b>：左键已学习为 iKeyMouse_KM Consumer Control · F7 / 65；单击、双击、三击、长按分别配置</sub>
+</td>
+<td width="58%" align="center" valign="top">
+<img src="assets/screenshots/02-add-step.jpg" width="300" alt="双键翻页 v3.2 添加步骤实机截图：截图选点、截图滑动、键盘组合键、等待、指定位置点击、自定义滑动，上滑/下滑 25% 与 50%，点击左右侧与中央，以及音量、媒体控制、系统返回、回到桌面和屏蔽按键"><br>
+<sub><b>添加步骤</b>：截图选点与滑动、25% / 50% 上下滚动、键盘组合键、媒体控制、系统返回与屏蔽按键</sub>
+</td>
+</tr>
+</table>
+
+*以上为 v3.2 在手机上的真实界面截图（1080 像素宽，未改界面内容）。实机按键识别记录见 [设备兼容记录](docs/compatibility.md)。*
 
 ## 为什么值得装一个
 
@@ -62,7 +79,7 @@
 
 ## 参与和反馈
 
-- **设备兼容反馈：** 用 [兼容性 Issue 模板](https://github.com/Ni-teacher/shuangjianshenqi/issues/new/choose) 告诉我们翻页器型号、手机 Android 版本、阅读器名称和复现步骤；只填键名，不要公开蓝牙地址、序列号、个人书页或诊断原文。
+- **设备兼容反馈：** 用 [兼容性 Issue 模板](https://github.com/Ni-teacher/shuangjianshenqi/issues/new/choose) 告诉我们翻页器型号、手机 Android 版本、阅读器名称和复现步骤；只填键名，不要公开蓝牙地址、序列号、个人书页或诊断原文。目前公开的识别样本（iKeyMouse_KM 左键 F7 / 65）整理在 [设备兼容记录](docs/compatibility.md)。
 - **改代码 / 跑测试：** 见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [使用手册](docs/guide.md)。当前测试范围：4 组纯 Java 测试（GitHub Actions 每次提交自动运行）与 12 项 Robolectric 模拟事件测试（需本地依赖缓存）；三击等真实蓝牙与目标应用手势仍待更多真机反馈。
 - **如果这个工具帮你少按了几次屏幕**，给仓库点个 Star，或者把好用的配置写进 Issues——下一位读者会更容易找到它。
 

@@ -18,6 +18,23 @@
 
 > Notes for v3.2: the installed app label is **双键翻页** and the package id is `local.pager.duo`; the UI and manual are currently in Chinese. The project is called **双键神器（DuoKey）**.
 
+## Real app screens (v3.2)
+
+<table>
+<tr>
+<td width="42%" align="center" valign="top">
+<img src="assets/screenshots/01-key-settings.jpg" width="300" alt="DuoKey v3.2 key settings screen on a phone: the left key is learned as iKeyMouse_KM Consumer Control · F7 / 65; single press is bound to tap-left and double, triple and long press can be configured separately"><br>
+<sub><b>Key settings</b>: left key learned as iKeyMouse_KM Consumer Control · F7 / 65; single, double, triple and long press are configured independently</sub>
+</td>
+<td width="58%" align="center" valign="top">
+<img src="assets/screenshots/02-add-step.jpg" width="300" alt="DuoKey v3.2 add-step screen on a phone: screenshot pick, screenshot swipe, keyboard shortcuts, wait, fixed-position tap, custom swipe, scroll up/down 25% and 50%, tap left/right/center, volume, media controls, back, home and block key"><br>
+<sub><b>Add a step</b>: screenshot picking and swiping, 25% / 50% scrolling, keyboard shortcuts, media controls, system back and block-key</sub>
+</td>
+</tr>
+</table>
+
+*Actual v3.2 screen captures from a phone (1080 px wide, UI unchanged). The left-key capture is recorded in the [device compatibility log](docs/compatibility.md) (Chinese).*
+
 ## What it does
 
 - **One pair of keys, every reading mode.** Each of the two keys supports **single, double, triple and long press** — up to **8 actions per preset**, with **6 independent presets** you can rename and switch on the phone without plugging the remote back into a PC.
@@ -48,7 +65,7 @@ Use DuoKey as a quick test bed for a two-key macropad or remote: have the hardwa
 
 ## Feedback and contributing
 
-Open an [Issue](https://github.com/Ni-teacher/shuangjianshenqi/issues/new/choose) to report a device, reader or Android version that works or does not. Please include the page-turner model, phone model and Android version, reader app, and what you tried; do not post Bluetooth addresses, serial numbers, personal pages or raw diagnostics. Pull requests are welcome. If this tool saves you some tapping, a star helps the next reader find it.
+Open an [Issue](https://github.com/Ni-teacher/shuangjianshenqi/issues/new/choose) to report a device, reader or Android version that works or does not. The public recognition sample so far (iKeyMouse_KM left key, F7 / 65) is kept in the [device compatibility log](docs/compatibility.md) (Chinese). Please include the page-turner model, phone model and Android version, reader app, and what you tried; do not post Bluetooth addresses, serial numbers, personal pages or raw diagnostics. Pull requests are welcome. If this tool saves you some tapping, a star helps the next reader find it.
 
 ## License
 
