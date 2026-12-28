@@ -1,0 +1,15 @@
+<resources>
+ <string name="description">过滤已绑定的外接按键，模拟触摸、系统操作或向当前编辑区发送快捷键。应用不读取输入文本、不联网，截图只用于本地选点。</string>
+ <style name="DuoDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+  <item name="android:colorAccent">#334FE2</item>
+  <item name="android:windowBackground">@drawable/dialog</item>
+  <item name="android:textColorPrimary">#111C34</item>
+  <item name="android:textColorSecondary">#57657B</item>
+ </style>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:fontFamily">sans</item><item name="android:colorAccent">#334FE2</item>
+  <item name="android:alertDialogTheme">@style/DuoDialog</item>
+  <item name="android:statusBarColor">#F3F5FA</item><item name="android:windowLightStatusBar">true</item>
+  <item name="android:navigationBarColor">#FFFFFF</item><item name="android:windowLightNavigationBar">true</item>
+ </style>
+</resources>

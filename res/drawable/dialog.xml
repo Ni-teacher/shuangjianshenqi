@@ -1,0 +1,3 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="10dp">
+ <shape android:shape="rectangle"><solid android:color="#FFFFFF"/><corners android:radius="22dp"/></shape>
+</inset>
